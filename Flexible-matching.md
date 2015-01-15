@@ -8,3 +8,25 @@ function somethingLike(value) {
   };
 }
 ```
+
+```javascript
+
+provider
+  .given('there is a product')
+  .uponReceiving("request for products")
+  .withRequest({
+    method: "get",
+    path: "/products"
+  })
+  .willRespondWith(
+    200,
+    {},
+    {
+      "collection": [
+        {
+          id: somethingLike(1)
+        }
+      ]
+    }
+  );
+```
