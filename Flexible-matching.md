@@ -9,7 +9,6 @@ Define this function (it will be added to Pact soon).
 function term(term) {
   return {
     "json_class": "Pact::Term",
-    "contents" : value,
     "data": {
       "generate": term.generate,
       "matcher": {
