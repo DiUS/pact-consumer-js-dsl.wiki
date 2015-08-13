@@ -1,0 +1,1 @@
+The Angular test http dependency won't allow real HTTP requests through, but you can use Pact with https://github.com/yearofmoo/ngMidwayTester
