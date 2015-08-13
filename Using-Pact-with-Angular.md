@@ -1,6 +1,6 @@
 The Angular test http dependency won't allow real HTTP requests through, but you can use Pact with [ngMidwayTester](https://github.com/yearofmoo/ngMidwayTester). ngMidwayTester provides a mock backend that allows interactions to pass through to the mock server.
 
-To use it, add ng-midway-tester to your package.json (assuming your using NPM) and then do an `npm install`. Upi need to make sure that `./node_modules/ng-midway-tester/src/ngMidwayTester.js` is included with your tests.
+To use it, add ng-midway-tester to your package.json (assuming your using NPM) and then do an `npm install`. You need to make sure that `./node_modules/ng-midway-tester/src/ngMidwayTester.js` is included with your tests.
 
 Then in your pact test, you need to add a before block that sets up the http back with ngMidwayTester and an after block to tear it down.
 
